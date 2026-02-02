@@ -1,0 +1,836 @@
+[
+  {
+    "name": "Amaro",
+    "id": "103",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Babeczki z owocem duże",
+    "id": "034",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Babeczki z owocem małe",
+    "id": "132",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Bajaderka",
+    "id": "009",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Bałwanek bezowy",
+    "id": "041",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Beza kremowa",
+    "id": "041",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Deser w kubku",
+    "id": "115",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Ekler",
+    "id": "057",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Francuskie owocowe",
+    "id": "065",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Francuskie serowe",
+    "id": "065",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Kremówka papieska",
+    "id": "091",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Mikołaje",
+    "id": "010",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Napoleonka",
+    "id": "41",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Omlet",
+    "id": "159",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Ptyś",
+    "id": "041",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Rogal marciński",
+    "id": "099",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Rurka z budyniem",
+    "id": "047",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Tortoletka",
+    "id": "095",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Tortowe",
+    "id": "041",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "W-Z",
+    "id": "002",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "W-Z-X",
+    "id": "046",
+    "category": "Ciastka kremowe i francuskie",
+    "image": null
+  },
+  {
+    "name": "Drożdżowe z kruszonką",
+    "id": "110",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Drożdżowe owocowe",
+    "id": "111",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka brzoskwinia",
+    "id": "001",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka budyń",
+    "id": "001",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka jabłko+mak",
+    "id": "001",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka jagoda",
+    "id": "114",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka mak",
+    "id": "001",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka marmolada",
+    "id": "001",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka powidła+ bita śm.",
+    "id": "013",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka półfrancuska",
+    "id": "001",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka ser",
+    "id": "001",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka śliwka",
+    "id": "006",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Bułka truskawka",
+    "id": "113",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Makowiec duży",
+    "id": "048",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Makowiec mały",
+    "id": "003",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Pączek marmolada",
+    "id": "001",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Pączek bita śmietana",
+    "id": "112",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Pączek czekoladowy",
+    "id": "074",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Pączek pistacja",
+    "id": "014",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Pączek toffi",
+    "id": "137",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Pączek wiedeński",
+    "id": "082",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Pączuszki na wagę",
+    "id": "066",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Racuch (z wiśnią)",
+    "id": "136",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Pizza",
+    "id": "043",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Strucla makowa/owocowa/serowa",
+    "id": "004",
+    "category": "Drożdżówka",
+    "image": null
+  },
+  {
+    "name": "Babeczki do święcenia",
+    "id": "064",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Babeczki DUO",
+    "id": "054",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Babka cytrynowa",
+    "id": "058",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Babka czekoladowa",
+    "id": "020",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Babka drożdżowa",
+    "id": "005",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Babka makowa",
+    "id": "097",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Babka waniliowa",
+    "id": "149",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Biszkopt kiwi",
+    "id": "151",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Borówkowe",
+    "id": "063",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Czekoladowe z owocem",
+    "id": "129",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Dyniowe",
+    "id": "089",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Jabłecznik",
+    "id": "016",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Jesienne z powidłami",
+    "id": "026",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Jogurtowe z brzoskwinią",
+    "id": "118",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Jogurtowe z budyniem",
+    "id": "056",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Jogurtowe z kokosem",
+    "id": "131",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Krajanka deserowa",
+    "id": "037",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Kruche z owocem",
+    "id": "017",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Kukułka",
+    "id": "128",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Marchewkowe",
+    "id": "087",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Mazurek",
+    "id": "076",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Orkiszowe z jabłkiem",
+    "id": "117",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Piaskowe",
+    "id": "024",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Piaskowe owocowe",
+    "id": "056",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Piaskowo-serowe",
+    "id": "069",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Piernik kasztelański",
+    "id": "155",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Piernik przekładany",
+    "id": "021",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Piernik serduszko",
+    "id": "165",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Piernik śliwkowy",
+    "id": "044",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Pomarańczowe",
+    "id": "081",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Rabarbarowe",
+    "id": "061",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Rolada bita śmietana",
+    "id": "028",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Rolada kremowa",
+    "id": "028",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Rolada makowa",
+    "id": "027",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Rolada owocowa",
+    "id": "121",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Sernik czekoladowy",
+    "id": "030",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Sernik malinowy",
+    "id": "083",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Sernik wiedeński",
+    "id": "038",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Sernik z brzoskwinią",
+    "id": "070",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Sernik z makiem",
+    "id": "015",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Sernik z pistacją",
+    "id": "033",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Sernik z rodzynką",
+    "id": "070",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Sernik z borówką KG/SZT",
+    "id": "098",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Stefanka",
+    "id": "029",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Śliwkowe",
+    "id": "080",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Tarta owocowa/z makiem",
+    "id": "owocowa",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Truflowe z jabłkiem",
+    "id": "120",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Zebra",
+    "id": "067",
+    "category": "Ciasta wypiekane",
+    "image": null
+  },
+  {
+    "name": "Adwokatowe",
+    "id": "073",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Biszkopt z owocem (kapselek)",
+    "id": "39",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Fale Dunaju",
+    "id": "85",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Cappuccino",
+    "id": "133",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Casablanca",
+    "id": "105",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Cherry",
+    "id": "7",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Chmurka",
+    "id": "125",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Chrupiące mango",
+    "id": "018",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Czarny las",
+    "id": "019",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Delicja",
+    "id": "141",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Gruszkowe",
+    "id": "107",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Hiszpan",
+    "id": "163",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Malibu",
+    "id": "90",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Lawendowe",
+    "id": "079",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Leśny Mech",
+    "id": "25",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Orzechowe",
+    "id": "101",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Pistacjowa fantazja",
+    "id": "088",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Sernik grecki",
+    "id": "52",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Tiramisu",
+    "id": "126",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Toffi",
+    "id": "106",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Wiśniowe",
+    "id": "153",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "MIX ciast krojonych wypiekanych i/lub na zimno",
+    "id": "146",
+    "category": "Ciasta z bitej śmietany/budyniu",
+    "image": null
+  },
+  {
+    "name": "Babeczki jogurtowe mini",
+    "id": "150",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Baletki",
+    "id": "31",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Bezy na wagę",
+    "id": "60",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Faworki",
+    "id": "104",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Groszek ptysiowy",
+    "id": "45",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Herbatniki kukułkowe",
+    "id": "62",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Herbatniki maślane z cukrem",
+    "id": "144",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Herbatniki maślane z toffi",
+    "id": "138",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Klawisze",
+    "id": "108",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Kopytka",
+    "id": "50",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Paluchy francuskie",
+    "id": "71",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Pasztecik z kapustą",
+    "id": "148",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Pasztecik z mięsem",
+    "id": "148",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Kostka brownie z toffi i orzech.",
+    "id": "119",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Kostka piernik kokosowa",
+    "id": "94",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Kostka piernik pomarańczowa",
+    "id": "75",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Kostka piernik porzeczkowa",
+    "id": "92",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Kostka piernik śmietanowa",
+    "id": "127",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Ptyśki z bitą śmietaną",
+    "id": "123",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Rogale francuskie",
+    "id": "135",
+    "category": "Na wagę",
+    "image": null
+  },
+  {
+    "name": "Tort",
+    "id": "12",
+    "category": "Torty",
+    "image": null
+  },
+  {
+    "name": "Tort książka (NA KOMUNIĘ)",
+    "id": "49",
+    "category": "Torty",
+    "image": null
+  },
+  {
+    "name": "Tort okolicznościowy",
+    "id": "72",
+    "category": "Torty",
+    "image": null
+  }
+]
